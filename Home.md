@@ -16,4 +16,4 @@ This is a "endless runner" game where you evade stuff while rolling in a tunnel.
 4. Music
 5. Figure out a way so you can place callback functions outside of main.c and to their own respective files
 
-![](https://imgur.com/ioOecJk)
+![First Screenshot](https://i.imgur.com/yGbikL4.png)
