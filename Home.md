@@ -6,7 +6,7 @@ This is a "endless runner" game where you evade stuff while rolling in a tunnel.
 - Added basic functionality(draw a coordinate system, grid on each axis pair).
 - Added Makefile that can use headers from a separate file called 'include' and source code from a separate file 'src'.
 - Basic skeleton for gl and glut, registered callback functions for keyboard, display and reshape.
-
+- error handling function for setting sizes, most likely will add an function that will handle gl errors
 ***
 
 **TODO:**
